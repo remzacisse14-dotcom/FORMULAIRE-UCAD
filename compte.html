@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+        form{
+            width: 50%;
+            margin-left: 25%;
+            padding: 20px;
+            border-radius: 5px;
+            background: white;
+            border: 1px solid;
+        }
+        h2{
+            background: gray;
+            text-align: center;
+            padding: 10px; ;
+        }
+        .alert{
+            color: red;
+            margin-bottom: 20px;
+        }
+        .case{
+            margin: 25px;
+            padding: 10px;
+            display: flex;
+            margin-bottom: 10px;
+
+        }
+        label{
+             width: 250px;
+             font-weight: bold;
+        }
+        .boutons{
+            text-align: center;
+            margin-top: 20px;
+        }
+        button{
+            padding: 10px 20px;
+            border: none;
+            color: white;
+            margin: 5px;
+        }
+        .reg {
+            background-color: aqua;
+        }
+        .val{
+            background-color: green;
+        }
+        .ann{
+            background-color: red;
+        }
+
+     </style>
+</head>
+<body>
+ <div>
+    <h2>création de votre compte d'accés</h2>
+    <fieldset>
+    <div class="alert">
+        <ul>
+            <li> les champs sont obligatoires</li>
+            <li>le mot de passe doit contenir 8 caractéres minimum avec 
+                un mélange de chiffres et de lettres</li>
+        </ul>
+     </div>
+     </fieldset>
+     <form>
+        <div class="case">
+            <label>type d'identifiant</label>
+            <select>
+                <option>selectionnez le type d'identifiant</option>
+                <option>Numéro étudiant</option>
+                <option>Email</option>
+            </select>
+        </div>
+        <div class="case">
+            <label> votre identifiant </label>
+            <input type="text" placeholder="votre identifiant">
+            
+        </div>
+        <div class="case">
+            <label>Nom</label>
+            <input type="text"placeholder="nom de famille">
+        </div>
+        <div class="case" >
+        <label>prenoms</label>
+        <input type="text" placeholder="prenoms">
+        </div>
+        <div class="case">
+            <label>Mot de passe:</label>
+            <input type="password" placeholder="creer un mot de passe" >
+        </div>
+        <div class="case">
+            <label>confirmation du mot de passe</label>
+            <input type="password" placeholder="confirmer votre mot de passe">
+
+        </div>
+        <div class="case">
+            <label>Email personnel</label>
+            <input type="email" placeholder="E-mail personnel">
+        </div>
+        <div class="case">
+            <label>captcha:</label>
+            <input type="text" placeholder="Saisissez les caractéres ci dessous">
+        </div>
+        <div class="case">
+            <button class="reg">Régénérer</button>
+        </div>
+        <div class="boutons">
+            <button class="val">Valider</button>
+            <button type="reset" class="ann">Annuler</button>
+
+            
+        </div>
+     </form>
+
+ </div>
+       
+</body>
+</html>
